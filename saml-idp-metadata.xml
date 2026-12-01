@@ -1,0 +1,12 @@
+<EntityDescriptor xmlns="urn:oasis:names:tc:SAML:2.0:metadata" entityID="https://1lkla.github.io/volc-oidc-probe/saml-idp">
+  <IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <KeyDescriptor use="signing">
+      <KeyInfo xmlns="http://www.w3.org/2000/09/xmldsig#">
+        <X509Data><X509Certificate>MIIC9DCCAdygAwIBAgIUZNEQAcEiwsOz1Vin90uZ3mw5qIUwDQYJKoZIhvcNAQELBQAwETEPMA0GA1UEAwwGdGVzdGNhMB4XDTI2MTIwMTA2MzQ0NloXDTI2MTIwMzA2MzQ0NlowEzERMA8GA1UEAwwIb2lkY3Rlc3QwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCuC/pwWgou8jK2NCg4Dy7sRHhpNjQaf2Ytx0//EnlckQQ9OgQZ0rITqdg6Ncniiky3FZ8bCSDsjHv+JVgk6BRAImlsBuKotLOQcOIerl7Z9RUK9rTAaunW4rqKJWsUKKVGluD5Sp3uJF3hwq87x3kpIAV4qRUTv+DpiRPx+szcx6L0z84u/+Q9NKakjQEjg4jG+KKPMlh+KoI2u33Pi0kxFPv6wrwGZbbQ8VV4pHqd9IUS9KYovlgGKs6a85vu+dfwfHaqMOoiigvs5a9+qUHOChVfQ2E1Hzqc0uzNXgmiiREIAO2hiy/YQ8efi28K5zP86n72Fp7+r9KTkMRCU6lfAgMBAAGjQjBAMB0GA1UdDgQWBBQnziBVoAmQczULvPwRprq2quuDEzAfBgNVHSMEGDAWgBTkNSgmIpta4imJfylb6obsBFHXhTANBgkqhkiG9w0BAQsFAAOCAQEAUJkA/AOp+zn3iqKTx/41Zd6THZh2OkcEo6Jo+dsy7NZvxm50eTy9wBQ+IDKQYuNATWjS5+jvVXwoCUCZBWwFKUuUuZBbZOuhGG0WVxEkto6E7JNGEMZt03k8hpl2dxmC7E0aoLHL3SjmWcfWfnHJYvBhUpexjLYXiFDk6wKvT8YuZuLj8zIwyJJtMEbI0Fi4QBFxxuVCVIw46FzaIzs5Bf0pcecbCyng3Q3l2sQ/VWAQ9yKAB/FACCBmvL5Uvn+h4cAgMApRDfYBtHhDCVR2rQPYVO96jM0KNp57qTM2Z6p3Oh/qBeykAjzDmHnVkO5W/Cu4sH41b9kQwVrQ/50icg==</X509Certificate></X509Data>
+      </KeyInfo>
+    </KeyDescriptor>
+    <NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:persistent</NameIDFormat>
+    <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://1lkla.github.io/volc-oidc-probe/saml/sso"/>
+    <SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://1lkla.github.io/volc-oidc-probe/saml/sso"/>
+  </IDPSSODescriptor>
+</EntityDescriptor>
