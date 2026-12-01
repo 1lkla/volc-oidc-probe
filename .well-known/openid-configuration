@@ -1,0 +1,1 @@
+{"issuer":"https://1lkla.github.io/volc-oidc-probe","jwks_uri":"https://1lkla.github.io/volc-oidc-probe/jwks.json","response_types":["id_token"],"subject_types":["public"],"id_token_signing_alg_values_supported":["RS256"]}
